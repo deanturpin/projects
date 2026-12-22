@@ -2,15 +2,32 @@
 
 Project ideas and side hustles, explored with Claude Code before committing to full development.
 
+## Live
+
+Ideas that became real projects.
+
+- [Voski](https://voski.app/): private, offline interpreter for two people sharing one phone (was [Universal translator](https://github.com/deanturpin/projects/issues/4))
+- [IDapp](https://idapp.io): identifies a song and opens it in Apple Music, Tidal or Spotify (adding matches to a Tidal playlist is still open in [#22](https://github.com/deanturpin/projects/issues/22))
+- [LFT26](https://turp.trade): paper-trading bot with an hourly backtester, in Rust (was [GoAT](https://github.com/deanturpin/projects/issues/3))
+- [Meeting cost calculator](https://github.com/deanturpin/cost): that meeting cost how much?! The web version is built, the command line one is still open in [#15](https://github.com/deanturpin/projects/issues/15)
+- Roomba control: drive a Roomba from a web page on your own network (was [hacking Roomba](https://github.com/deanturpin/projects/issues/6))
+
+## Parked
+
+Started, but quiet for now. Dates are the last push.
+
+- [stooge](https://github.com/deanturpin/stooge): network traffic replayer for PCAP files (March 2026)
+- [stems](https://github.com/deanturpin/stems): high-quality audio stem separation with Demucs v4 and ONNX Runtime in C++, see [#25](https://github.com/deanturpin/projects/issues/25) (January 2026)
+- [KEYQ](https://github.com/deanturpin/keyq): FFT library and Logic Pro plugin with key-aware musical EQ (January 2026)
+- Sonos cast test app: Sonos casting is hard! (November 2025)
+- [novono](https://github.com/deanturpin/novono): voice note transcription PWA, offline and private (October 2025)
+- airport: flight tracking and analysis (October 2025)
+- [roomtone](https://github.com/deanturpin/roomtone): generative music from room acoustics (September 2025)
+
 ## New candidates
 
-- [airport](https://github.com/deanturpin/airport): Flight tracking and analysis
-- [novono](https://github.com/deanturpin/novono): Voice note transcription PWA (offline, private)
 - [Instagram speed player](https://github.com/deanturpin/projects/issues/21): bypass video time limits with speed manipulation
-- [GoAT](https://github.com/deanturpin/projects/issues/3): Go trading strategy backtester
-- [Universal translator](https://github.com/deanturpin/projects/issues/4): Go live translation
 - [EV charger alerts](https://github.com/deanturpin/projects/issues/5): notify when local charger becomes available
-- [hacking Roomba](https://github.com/deanturpin/projects/issues/6): https://hackingroomba.com/
 - [JSON over SIP](https://github.com/deanturpin/projects/issues/7): can we use Asterisk as a general purpose message hub?
 - [Bill splitter](https://github.com/deanturpin/projects/issues/8): using a token to save state, or even in the URL
 - [Car swap](https://github.com/deanturpin/projects/issues/9): swap nearly new cars with other people to avoid the depreciation hit
@@ -23,14 +40,10 @@ Project ideas and side hustles, explored with Claude Code before committing to f
 - Dictaphone transcriber app: Kim
 - [Command line compiler explorer](https://gitlab.com/germs-dev/explore)
 - [Video conferencing platform](https://github.com/deanturpin/projects/issues/26): web-based with WebRTC, learn real-time communication
-- Sonos cast test app
 - Streaming music CDJ: control pitch/tempo of streamed music (cache a bit first)
 
 ## Audio
 
-- [KEYQ](https://github.com/deanturpin/keyq): FFT library and Logic Pro plugin with key-aware musical EQ
-- [roomtone](https://github.com/deanturpin/roomtone): generative music from room acoustics
-- [stems](https://github.com/deanturpin/stems): high-quality audio stem separation with Demucs v4 and ONNX Runtime (C++)
 - [Audio calibration system](https://github.com/deanturpin/projects/issues/27): system-wide headphone and hearing compensation (C++ native + web UI)
 - [Hush](hush): offline-first sleep and meditation PWA with ad-free ambient soundscapes from BBC Sound Effects
 
@@ -39,7 +52,6 @@ Project ideas and side hustles, explored with Claude Code before committing to f
 - [Mandelbrot stress tester](https://github.com/deanturpin/projects/issues/12): brot
 - [Tidal CLI](https://github.com/deanturpin/projects/issues/13): play tidal music from the command line
 - [Algorithm visualisation tool](https://github.com/deanturpin/projects/issues/14): animated algorithms for fun and education
-- [Meeting cost calculator](https://github.com/deanturpin/projects/issues/15): that meeting cost how much?! (cli and web)
 
 ## Developer Tools & Productivity
 
